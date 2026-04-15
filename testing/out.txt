@@ -1,0 +1,10 @@
+Hex: #191624
+Hex: #26233f
+Hex: #422634
+Hex: #503655
+Hex: #9b669f
+Hex: #cc7e9d
+Hex: #f4b094
+Hex: #814a6d
+Hex: #743840
+Hex: #b15e65
